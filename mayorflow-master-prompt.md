@@ -24,3 +24,9 @@ Design testimonial cards with portraits and approved quotations if supplied. Lab
 ## Delivery
 
 Provide one portable index.html with embedded styling, scripts, founder portrait and local preview artwork, plus an installable WordPress theme and this prompt. Include accessible navigation, user-initiated video playback, a direct Drive fallback, responsive layouts, meaningful image descriptions and an email CTA. Verify mobile and desktop layout, controls, links and packaging. Commit the deliverables to Mayorjoejr/mayorflow.
+
+## Expanded homepage
+
+Feature all eight distinct recordings after checking file hashes for duplicates. Label each recording by the workflow visible in it. Group the playable demos under Bookings, Property and Chat, alongside three implementation screenshots. Let visitors assess the scope through Basic, Standard and Premium service columns with enquiry links and no listed prices. Explain discovery, conversation design, integration testing and pilot review. Answer questions about channel selection, existing tools, escalation, scoping, timing and measurement.
+
+Use an original cobalt telephone image in the hero and a physical workflow-mapping image in the process section. Add an interactive missed-enquiry calculator with editable monthly lead volume, conversion rate and average sale value in USD. Label monthly and annual figures as illustrative potential revenue and keep them separate from verified results or profit.
