@@ -34,3 +34,7 @@ Use an original cobalt telephone image in the hero and a physical workflow-mappi
 ## Industry pages and platform identity
 
 Preserve the homepage conversion path and link to four dedicated pages for insurance agencies, restaurants, dental reception and property management. Feature insurance first. For each niche, show three common requests, the handoff, a pilot metric, an illustrative conversation and a related portfolio recording with its actual business context. Add links for home services, legal intake and salon enquiries. Keep platform marks visible and self-contained for ElevenLabs, Retell AI, Vapi, GoHighLevel, Voiceflow and Botpress. Explain each platform’s role and link its product site. Use sector-specific editorial photographs in the industry guide and support all pages inside the WordPress theme.
+
+## On-page film gallery and expanded conversion content
+
+Keep eight selectable recordings inside a visible, responsive homepage player. Link related industry-page demonstrations directly to the matching player selection. Preserve the full Drive archive as a separate option. Include at least fourteen substantive homepage sections, with additional reception scenarios, a sample insurance callback brief, an evaluation scorecard and clearly labelled illustrative testimonials until approved quotes are supplied.
